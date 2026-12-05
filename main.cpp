@@ -175,6 +175,18 @@ protected:
     void keyPressEvent(QKeyEvent *event) override
     {
         switch (event->key()) {
+            case Qt::Key_G: {
+                const QString key = event->text();
+                if (files.isEmpty() || (key != "g" && key != "G"))
+                    break;
+
+                const qsizetype target = key == "g" ? 0 : files.size() - 1;
+                if (index != target) {
+                    index = target;
+                    showCurrent();
+                }
+            break;
+        }
         case Qt::Key_Right: case Qt::Key_K: case Qt::Key_L: case Qt::Key_N:
             advance(1); break;
         case Qt::Key_Left: case Qt::Key_H: case Qt::Key_J: case Qt::Key_P:
