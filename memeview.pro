@@ -1,11 +1,4 @@
-TEMPLATE = app
-TARGET = memeview
-QT += widgets gui
+QT += widgets multimedia multimediawidgets
 CONFIG += c++17
-
+TARGET = memeview
 SOURCES += main.cpp
-
-# install
-target.path = ~/bin
-INSTALLS += target
-

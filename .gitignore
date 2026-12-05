@@ -3,5 +3,7 @@ moc_*.cpp
 moc_*.h
 qrc_*.cpp
 ui_*.h
+*.o
+memeview
 .gdbinit
 .qmake.stash
